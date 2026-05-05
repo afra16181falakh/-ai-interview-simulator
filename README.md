@@ -8,7 +8,7 @@ An AI-powered web app that simulates real HR and technical interviews based on y
 * Instant feedback (score + suggestions)
 * Performance summary dashboard
 
-⸻
+
 
 **Tech Stack**
 
@@ -17,16 +17,16 @@ An AI-powered web app that simulates real HR and technical interviews based on y
 * AI: Anthropic Claude API
 * Database: SQLite / PostgreSQL
 
-⸻
+
 
 **Setup**
 
 **Backend**
-cd backend
-python -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
-uvicorn main:app --reload
+* cd backend
+* python -m venv venv
+* source venv/bin/activate
+* pip install -r requirements.txt
+* uvicorn main:app --reload
 
 **Frontend**
 cd frontend
