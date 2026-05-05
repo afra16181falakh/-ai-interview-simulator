@@ -29,9 +29,9 @@ An AI-powered web app that simulates real HR and technical interviews based on y
 * uvicorn main:app --reload
 
 **Frontend**
-cd frontend
-npm install
-npm run dev
+* cd frontend
+* npm install
+* npm run dev
 
 **How It Works**
 
